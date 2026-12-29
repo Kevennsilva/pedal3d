@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; }
+body { font: 15px system-ui, sans-serif; background: #11141b; color: #f5f7fa; height: 100dvh; overflow: hidden; }
+#map { position: fixed; inset: 0; }
+button, .btn { font: 600 15px system-ui, sans-serif; color: #f5f7fa; background: #262c3a; border: 0; border-radius: 12px; padding: 12px 16px; cursor: pointer; text-align: center; }
+button:disabled { opacity: .4; }
+[hidden] { display: none !important; }
+header { position: fixed; top: calc(env(safe-area-inset-top) + 10px); left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; pointer-events: none; }
+header > * { pointer-events: auto; }
+#status { background: #11141bd9; border-radius: 10px; padding: 8px 12px; font-size: 13px; }
+.tools { display: flex; flex-direction: column; gap: 8px; }
+.tools button { background: #11141be6; padding: 10px 14px; font-size: 13px; }
+#panel { position: fixed; left: 8px; right: 8px; bottom: calc(env(safe-area-inset-bottom) + 8px); max-width: 480px; margin: 0 auto; background: #11141bf0; border-radius: 20px; padding: 12px 14px; }
+.speed { text-align: center; line-height: 1; }
+.speed b { font-size: 52px; font-variant-numeric: tabular-nums; }
+.speed span { margin-left: 6px; color: #9aa4b5; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 12px; text-align: center; }
+.grid span { display: block; color: #9aa4b5; font-size: 11px; text-transform: uppercase; }
+.grid b { font-size: 18px; font-variant-numeric: tabular-nums; }
+.actions { display: flex; gap: 8px; }
+.actions > * { flex: 1; }
+.primary { background: #ff5a1f; }
+dialog { background: #161a23; color: inherit; border: 0; border-radius: 18px; padding: 16px; width: min(94vw, 460px); max-height: 80dvh; margin: auto; }
+dialog::backdrop { background: #000a; }
+dialog h2 { font-size: 18px; margin-bottom: 10px; }
+#rides { list-style: none; padding: 0; margin-bottom: 12px; }
+#rides li { border-top: 1px solid #2b3140; padding: 10px 0; }
+#rides small { display: block; color: #9aa4b5; margin-bottom: 8px; }
+#rides button { padding: 8px 12px; font-size: 13px; margin-right: 6px; }
+@media (orientation: landscape) and (max-height: 520px) { #panel { left: auto; margin: 0; width: 320px; } }
+.maplibregl-ctrl-top-left { margin-top: calc(env(safe-area-inset-top) + 50px); }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pedal 3D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+
+<header>
+  <div id="status">Procurando GPS…</div>
+  <div class="tools">
+    <button id="camera" title="Mudar câmera">Seguir</button>
+    <button id="history">Pedais</button>
+  </div>
+</header>
+
+<section id="panel">
+  <div class="speed"><b id="v">0,0</b><span>km/h</span></div>
+  <div class="grid">
+    <div><span>Distância</span><b id="d">0,00 km</b></div>
+    <div><span>Tempo</span><b id="t">00:00</b></div>
+    <div><span>Média</span><b id="avg">0,0</b></div>
+    <div><span>Máxima</span><b id="max">0,0</b></div>
+    <div><span>Subida</span><b id="gain">0 m</b></div>
+    <div><span>Altitude</span><b id="ele">–</b></div>
+  </div>
+  <div class="actions">
+    <button id="main" class="primary">Iniciar</button>
+    <button id="stop" hidden>Finalizar</button>
+    <button id="demo">Demonstração</button>
+  </div>
+</section>
+
+<dialog id="list">
+  <h2>Meus pedais</h2>
+  <ul id="rides"></ul>
+  <div class="actions">
+    <label class="btn">Importar GPX<input id="import" type="file" accept=".gpx" hidden></label>
+    <button id="close">Fechar</button>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
